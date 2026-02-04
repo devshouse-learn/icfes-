@@ -1,0 +1,436 @@
+{
+  "lectura_critica": [
+    {
+      "id": "LC001",
+      "pregunta": "El texto presenta la tecnología como:",
+      "opciones": [
+        "totalmente positiva",
+        "innecesaria",
+        "beneficiosa pero problemática",
+        "perjudicial en todos los casos"
+      ],
+      "respuesta": 2,
+      "explicacion": "La tecnología facilita pero también plantea desafíos sobre privacidad y dependencia."
+    },
+    {
+      "id": "LC002",
+      "pregunta": "El texto afirma que no decidir:",
+      "opciones": [
+        "evita problemas",
+        "elimina la responsabilidad",
+        "es imposible",
+        "también es una decisión"
+      ],
+      "respuesta": 3,
+      "explicacion": "El texto sostiene que no decidir no elimina la responsabilidad, pues también constituye una elección."
+    },
+    {
+      "id": "LC003",
+      "pregunta": "Según el texto, la democracia se fortalece con:",
+      "opciones": [
+        "elecciones frecuentes",
+        "obediencia absoluta",
+        "participación activa",
+        "silencio ciudadano"
+      ],
+      "respuesta": 2,
+      "explicacion": "La democracia requiere participación constante, vigilancia ciudadana y disposición al diálogo para mantener su legitimidad."
+    },
+    {
+      "id": "LC004",
+      "pregunta": "El texto considera el error como:",
+      "opciones": [
+        "una falla definitiva",
+        "algo que debe evitarse",
+        "una oportunidad de aprendizaje",
+        "una muestra de incapacidad"
+      ],
+      "respuesta": 2,
+      "explicacion": "El texto sostiene que equivocarse identifica oportunidades de mejora, siendo parte integral del aprendizaje."
+    },
+    {
+      "id": "LC005",
+      "pregunta": "El texto sostiene que la libertad de expresión debe ejercerse con:",
+      "opciones": [
+        "censura total",
+        "indiferencia",
+        "responsabilidad",
+        "temor"
+      ],
+      "respuesta": 2,
+      "explicacion": "La libertad de expresión implica reconocer los límites que impone el respeto por los demás, considerando que la palabra puede construir o dañar."
+    },
+    {
+      "id": "LC006",
+      "pregunta": "El texto indica que la ciencia:",
+      "opciones": [
+        "es inmutable",
+        "rechaza el cambio",
+        "se basa en dogmas",
+        "puede modificarse"
+      ],
+      "respuesta": 3,
+      "explicacion": "El conocimiento científico es provisional; nuevas evidencias pueden modificar teorías previamente aceptadas."
+    },
+    {
+      "id": "LC007",
+      "pregunta": "El propósito central de la educación es:",
+      "opciones": [
+        "repetir información",
+        "aprobar exámenes",
+        "formar pensamiento autónomo",
+        "imponer ideas"
+      ],
+      "respuesta": 2,
+      "explicacion": "La educación debe formar personas capaces de pensar de manera autónoma y participar activamente en la sociedad."
+    },
+    {
+      "id": "LC008",
+      "pregunta": "El texto sugiere que el lenguaje:",
+      "opciones": [
+        "es neutral",
+        "no tiene impacto",
+        "moldea la percepción",
+        "elimina interpretaciones"
+      ],
+      "respuesta": 2,
+      "explicacion": "El lenguaje influye en la manera como percibimos la realidad, pues no solo describe el mundo, sino que también lo interpreta."
+    },
+    {
+      "id": "LC009",
+      "pregunta": "El texto plantea que la ética:",
+      "opciones": [
+        "solo aplica a casos extremos",
+        "está presente en lo cotidiano",
+        "carece de utilidad",
+        "es teórica únicamente"
+      ],
+      "respuesta": 1,
+      "explicacion": "La ética se manifiesta en las decisiones cotidianas, no se limita a grandes dilemas morales, sino que orienta acciones que afectan a otros."
+    },
+    {
+      "id": "LC010",
+      "pregunta": "El texto resalta que la cooperación:",
+      "opciones": [
+        "limita el progreso",
+        "genera dependencia",
+        "facilita el logro de metas",
+        "elimina el esfuerzo"
+      ],
+      "respuesta": 2,
+      "explicacion": "La cooperación permite alcanzar objetivos que serían imposibles de lograr individualmente."
+    },
+    {
+      "id": "LC011",
+      "pregunta": "El texto define la identidad como:",
+      "opciones": [
+        "inmutable",
+        "individual únicamente",
+        "un proceso dinámico",
+        "determinada biológicamente"
+      ],
+      "respuesta": 2,
+      "explicacion": "La identidad se construye a partir de experiencias personales y colectivas, siendo un proceso dinámico influido por el entorno social y cultural."
+    },
+    {
+      "id": "LC012",
+      "pregunta": "El texto destaca el diálogo porque:",
+      "opciones": [
+        "evita pensar",
+        "impone opiniones",
+        "resuelve conflictos",
+        "genera violencia"
+      ],
+      "respuesta": 2,
+      "explicacion": "El diálogo es una herramienta esencial para la resolución pacífica de conflictos."
+    },
+    {
+      "id": "LC013",
+      "pregunta": "El texto sugiere que el tiempo:",
+      "opciones": [
+        "elimina los hechos",
+        "cambia las interpretaciones",
+        "detiene el análisis",
+        "simplifica la realidad"
+      ],
+      "respuesta": 1,
+      "explicacion": "El paso del tiempo modifica la manera en que interpretamos los hechos; lo que parecía insignificante puede adquirir relevancia desde una nueva perspectiva."
+    },
+    {
+      "id": "LC014",
+      "pregunta": "El texto define la responsabilidad social como:",
+      "opciones": [
+        "actuar sin pensar",
+        "obedecer normas",
+        "considerar el impacto colectivo",
+        "evitar decisiones"
+      ],
+      "respuesta": 2,
+      "explicacion": "La responsabilidad social implica considerar las consecuencias de nuestras acciones en la comunidad."
+    },
+    {
+      "id": "LC015",
+      "pregunta": "El texto afirma que la crítica constructiva se caracteriza por:",
+      "opciones": [
+        "la agresión",
+        "la subjetividad",
+        "la argumentación",
+        "el silencio"
+      ],
+      "respuesta": 2,
+      "explicacion": "La crítica constructiva no busca destruir, sino mejorar, fundamentándose en argumentos y no en ataques personales."
+    },
+    {
+      "id": "LC016",
+      "pregunta": "El texto destaca la reflexión porque:",
+      "opciones": [
+        "retrasa la acción",
+        "confunde al individuo",
+        "dificulta decidir",
+        "mejora la comprensión"
+      ],
+      "respuesta": 3,
+      "explicacion": "Reflexionar permite comprender mejor la realidad y tomar decisiones más conscientes."
+    },
+    {
+      "id": "LC017",
+      "pregunta": "Según el texto, el pensamiento crítico se caracteriza principalmente por:",
+      "opciones": [
+        "generar conflictos innecesarios",
+        "desafiar el poder por rebeldía",
+        "buscar una comprensión más profunda",
+        "eliminar las tradiciones"
+      ],
+      "respuesta": 2,
+      "explicacion": "El pensamiento crítico surge de la necesidad de entender mejor la realidad, no del deseo de destruir lo existente."
+    },
+    {
+      "id": "LC018",
+      "pregunta": "El texto sugiere que el rechazo inicial de una idea se debe principalmente a:",
+      "opciones": [
+        "su falta de rigor",
+        "su dificultad de comprensión",
+        "su capacidad transformadora",
+        "su escaso valor práctico"
+      ],
+      "respuesta": 2,
+      "explicacion": "Las ideas que alteraban el orden establecido parecían peligrosas no por su falsedad, sino por su capacidad de transformar la manera de entender la realidad."
+    },
+    {
+      "id": "LC019",
+      "pregunta": "El texto plantea que las ideas deben analizarse considerando:",
+      "opciones": [
+        "únicamente su estructura",
+        "solo la intención del autor",
+        "el contexto en que se producen",
+        "su extensión"
+      ],
+      "respuesta": 2,
+      "explicacion": "El conocimiento se construye dentro de contextos sociales, culturales y políticos específicos; por ello deben considerarse las condiciones en que surgen las ideas."
+    },
+    {
+      "id": "LC020",
+      "pregunta": "Según el texto, el análisis crítico del lenguaje permite:",
+      "opciones": [
+        "memorizar mejor la información",
+        "identificar intenciones e ideologías",
+        "simplificar los mensajes",
+        "eliminar la ambigüedad"
+      ],
+      "respuesta": 1,
+      "explicacion": "Analizar críticamente el discurso implica descubrir no solo lo que se dice, sino aquello que se intenta imponer como natural o incuestionable."
+    },
+    {
+      "id": "LC021",
+      "pregunta": "El texto enfatiza que el avance científico debe ir acompañado de:",
+      "opciones": [
+        "rapidez",
+        "competencia",
+        "control político",
+        "reflexión ética"
+      ],
+      "respuesta": 3,
+      "explicacion": "El progreso científico conlleva responsabilidades éticas; no todo lo que es posible hacer resulta necesariamente correcto."
+    },
+    {
+      "id": "LC022",
+      "pregunta": "El texto defiende una educación orientada a:",
+      "opciones": [
+        "la memorización",
+        "la obediencia",
+        "la reflexión crítica",
+        "la competencia individual"
+      ],
+      "respuesta": 2,
+      "explicacion": "La educación debe promover el cuestionamiento y la argumentación para formar individuos capaces de participar activamente en la vida social y democrática."
+    },
+    {
+      "id": "LC023",
+      "pregunta": "El texto considera el disenso como:",
+      "opciones": [
+        "un riesgo social",
+        "una amenaza política",
+        "un obstáculo cultural",
+        "una oportunidad de crecimiento"
+      ],
+      "respuesta": 3,
+      "explicacion": "El disenso, lejos de ser una amenaza, constituye una oportunidad para el crecimiento colectivo y permite corregir errores."
+    },
+    {
+      "id": "LC024",
+      "pregunta": "El principal problema señalado en el texto es:",
+      "opciones": [
+        "la falta de información",
+        "el exceso de análisis",
+        "la acumulación sin reflexión",
+        "la censura informativa"
+      ],
+      "respuesta": 2,
+      "explicacion": "El acceso masivo a información sin análisis conduce a la confusión; la capacidad de seleccionar, interpretar y evaluar resulta fundamental."
+    },
+    {
+      "id": "LC025",
+      "pregunta": "El texto propone una relación con la tradición basada en:",
+      "opciones": [
+        "el rechazo absoluto",
+        "la aceptación ciega",
+        "la indiferencia",
+        "la reflexión crítica"
+      ],
+      "respuesta": 3,
+      "explicacion": "La reflexión crítica permite valorar la tradición sin convertirla en un límite infranqueable para el cambio."
+    },
+    {
+      "id": "LC026",
+      "pregunta": "El ensayo se define en el texto como un espacio para:",
+      "opciones": [
+        "imponer ideas",
+        "transmitir datos",
+        "explorar y reflexionar",
+        "narrar hechos ficticios"
+      ],
+      "respuesta": 2,
+      "explicacion": "La escritura ensayística se caracteriza por la exploración de ideas más que por la afirmación de verdades definitivas."
+    },
+    {
+      "id": "LC027",
+      "pregunta": "La ambigüedad frente al intelectual se debe a que:",
+      "opciones": [
+        "sus ideas son irrelevantes",
+        "interpreta la realidad desde el poder",
+        "genera incomodidad al cuestionar",
+        "carece de contacto social"
+      ],
+      "respuesta": 2,
+      "explicacion": "Se desconfía de las ideas que incomodan o cuestionan lo establecido, revelando una expectativa contradictoria sobre el pensador."
+    },
+    {
+      "id": "LC028",
+      "pregunta": "El texto sostiene que el progreso auténtico requiere:",
+      "opciones": [
+        "mayor desarrollo técnico",
+        "acumulación de conocimiento",
+        "reflexión ética y social",
+        "crecimiento económico"
+      ],
+      "respuesta": 2,
+      "explicacion": "El verdadero progreso implica una reflexión ética sobre el uso del conocimiento y su impacto en la vida colectiva, no solo avance tecnológico."
+    },
+    {
+      "id": "LC029",
+      "pregunta": "Según el texto, la memoria histórica sirve principalmente para:",
+      "opciones": [
+        "mantener resentimientos",
+        "justificar conflictos",
+        "aprender del pasado",
+        "reemplazar la historia"
+      ],
+      "respuesta": 2,
+      "explicacion": "La memoria histórica cumple una función esencial; recordar permite aprender de experiencias previas para evitar repetir errores."
+    },
+    {
+      "id": "LC030",
+      "pregunta": "El texto plantea que la libertad debe entenderse como:",
+      "opciones": [
+        "ausencia total de límites",
+        "capacidad de actuar sin pensar",
+        "derecho individual absoluto",
+        "acción responsable"
+      ],
+      "respuesta": 3,
+      "explicacion": "El ejercicio de la libertad implica responsabilidad; actuar libremente significa asumir que cada decisión tiene impacto en los demás."
+    },
+    {
+      "id": "LC031",
+      "pregunta": "El texto defiende el debate público porque:",
+      "opciones": [
+        "elimina los conflictos",
+        "garantiza la unanimidad",
+        "fortalece la democracia",
+        "evita la crítica"
+      ],
+      "respuesta": 2,
+      "explicacion": "El debate público es una condición necesaria para la democracia; el intercambio de ideas, incluso conflictivo, fortalece la vida democrática."
+    },
+    {
+      "id": "LC032",
+      "pregunta": "El texto afirma que la ciencia se caracteriza por:",
+      "opciones": [
+        "ofrecer verdades definitivas",
+        "rechazar la duda",
+        "avanzar a partir de preguntas",
+        "evitar la incertidumbre"
+      ],
+      "respuesta": 2,
+      "explicacion": "La ciencia avanza mediante la formulación de preguntas; cada descubrimiento abre nuevas dudas que impulsan la investigación."
+    },
+    {
+      "id": "LC033",
+      "pregunta": "El texto plantea que la educación ciudadana debe centrarse en:",
+      "opciones": [
+        "memorizar leyes",
+        "imponer normas",
+        "fomentar la convivencia crítica",
+        "evitar el debate"
+      ],
+      "respuesta": 2,
+      "explicacion": "La educación ciudadana implica enseñar a dialogar, reconocer al otro y participar de manera crítica en la vida social."
+    },
+    {
+      "id": "LC034",
+      "pregunta": "El texto sostiene que el lector debe:",
+      "opciones": [
+        "aceptar el discurso como neutral",
+        "rechazar toda opinión",
+        "ignorar la perspectiva del autor",
+        "analizar críticamente el discurso"
+      ],
+      "respuesta": 3,
+      "explicacion": "Reconocer que todo discurso está atravesado por la perspectiva de quien lo produce obliga al lector a adoptar una postura crítica."
+    },
+    {
+      "id": "LC035",
+      "pregunta": "El texto critica una visión de la historia como:",
+      "opciones": [
+        "conflictiva",
+        "cambiante",
+        "lineal y progresiva",
+        "contradictoria"
+      ],
+      "respuesta": 2,
+      "explicacion": "El tiempo histórico no avanza de manera lineal; los avances van acompañados de retrocesos, evitando interpretaciones simplistas."
+    },
+    {
+      "id": "LC036",
+      "pregunta": "El texto concluye que la duda:",
+      "opciones": [
+        "debe evitarse",
+        "debilita el conocimiento",
+        "carece de valor",
+        "es parte fundamental del pensar"
+      ],
+      "respuesta": 3,
+      "explicacion": "La duda es parte esencial del conocimiento; la incertidumbre enriquece la comprensión de la realidad en lugar de empobrecer el pensamiento."
+    }
+  ]
+}
